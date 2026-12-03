@@ -1,4 +1,4 @@
-# Rollfall — Privacy Policy
+# Rollfall: Falling Ball Drop — Privacy Policy
 
 _Last updated: 2026-12-03_
 
